@@ -1,0 +1,1 @@
+gpui_renderer_wgpu: Font matching now considers the weights of a variable font's named instances, such as Bold, instead of only its default weight. ([#313](https://github.com/zed-industries/gpui/pull/313))

@@ -1,0 +1,1 @@
+gpui_platform_windows: A font's fallback families are found among the fonts added with `add_fonts` too, not only the system's, so a bundled fallback font such as an icon font is used. ([#312](https://github.com/zed-industries/gpui/pull/312))

@@ -1,0 +1,1 @@
+gpui_renderer_wgpu: Draw COLRv1 color glyphs, which the rasterizer can't color, as text in the text color on Linux and the web. They were drawn as emoji from their outline, and uploading them failed with a wgpu validation error. ([#417](https://github.com/zed-industries/gpui/pull/417))

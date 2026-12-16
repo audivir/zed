@@ -1,0 +1,1 @@
+gpui_platform_windows: Windows open at their requested position instead of a few pixels off, because the window frame is no longer assumed to be split evenly on each side. ([#318](https://github.com/zed-industries/gpui/pull/318))
